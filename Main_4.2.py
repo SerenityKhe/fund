@@ -22,7 +22,7 @@ import matplotlib.dates as mdates
 # ============================================================
 # PAGE CONFIG (ONLY ONCE)
 # ============================================================
-st.set_page_config(page_title="Master Thesis — Combined Figures", layout="wide")
+st.set_page_config(page_title="Thesis — Combined Figures", layout="wide")
 
 
 # ============================================================
